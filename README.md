@@ -16,7 +16,7 @@ The project demonstrates:
 
 The 2D Heat Equation:
 
-:contentReference[oaicite:0]{index=0}
+
 
 Where:
 - \(u\) → temperature
@@ -28,11 +28,7 @@ Where:
 
 Explicit FTCS (Forward Time Central Space):
 
-:contentReference[oaicite:1]{index=1}
-
 Stability condition:
-
-:contentReference[oaicite:2]{index=2}
 
 ---
 
