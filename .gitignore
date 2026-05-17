@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.png
+py_env/
+build/
+dist/
